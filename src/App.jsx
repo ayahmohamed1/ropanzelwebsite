@@ -9,7 +9,6 @@ import MemoriesPage from './pages/MemoriesPage.jsx'
 import FlowersPage  from './pages/FlowersPage.jsx'
 import SongPage     from './pages/SongPage.jsx'
 import LetterPage   from './pages/LetterPage.jsx'
-import PasswordPage from './pages/PasswordPage.jsx'
 
 const fade = {
   initial: { opacity: 0 },
@@ -23,7 +22,7 @@ const params = new URLSearchParams(window.location.search)
 const recipientName = params.get('name') || content.welcome.name
 
 export default function App() {
-  const [page, setPage] = useState('password')
+  const [page, setPage] = useState('welcome')
 
   const go   = (p) => setPage(p)
   const back = () => setPage('menu')
@@ -34,13 +33,6 @@ export default function App() {
 
       <AnimatePresence mode="wait">
         <motion.div key={page} {...fade}>
-
-          {page === 'password' && (
-            <PasswordPage
-              onSuccess={() => go('welcome')}
-              content={content}
-            />
-          )}
 
           {page === 'welcome' && (
             <WelcomePage

@@ -6,19 +6,6 @@ const content = {
   // Set to null to hide the music button
   music: '/music/music.mp3',
 
-  // --- Secret Date / Password Protection ---
-  password: {
-    code: '1122',
-    title: 'enter a secret date',
-    subtitle: 'a date only we know ♡',
-    buttonText: 'UNLOCK ♡',
-    errorMessages: [
-      'no babee!',
-      'no try 1122',
-    ],
-    sticker: '/images/hello-kitty-crying.jpg',
-  },
-
   welcome: {
     greeting: 'hello ',
     name: 'my love',
