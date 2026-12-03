@@ -19,7 +19,7 @@
   background: rgba(255, 255, 255, 0.6);
   backdrop-filter: blur(8px);
   padding: 2rem 1.5rem 2rem;
-  box-shadow: 0 8px 30px rgba(255, 77, 121, 0.08);
+  box-shadow: 0 8px 30px rgba(212, 106, 167, 0.08);
 }
 
 .header { text-align: center; }
@@ -61,14 +61,14 @@
   gap: 0.6rem;
   cursor: pointer;
   padding: 0.9rem;
-  box-shadow: 0 4px 16px rgba(255, 77, 121, 0.1);
+  box-shadow: 0 4px 16px rgba(212, 106, 167, 0.1);
   transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .gridItem:hover {
-  background: #fff5f8;
+  background: #FCF5F9;
   border-color: var(--red);
-  box-shadow: 0 8px 26px rgba(255, 77, 121, 0.24);
+  box-shadow: 0 8px 26px rgba(212, 106, 167, 0.24);
 }
 
 .gridIcon {
@@ -84,7 +84,7 @@
   height: 100%;
   object-fit: contain;
   mix-blend-mode: multiply;
-  filter: drop-shadow(0 3px 6px rgba(255, 77, 121, 0.18));
+  filter: drop-shadow(0 3px 6px rgba(212, 106, 167, 0.18));
 }
 
 .gridLabel {

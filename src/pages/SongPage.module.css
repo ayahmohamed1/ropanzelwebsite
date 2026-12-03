@@ -55,7 +55,7 @@
   border: 2px solid var(--red-pale);
   border-radius: 28px;
   padding: 1rem 1.5rem;
-  box-shadow: 0 8px 24px rgba(255, 77, 121, 0.12);
+  box-shadow: 0 8px 24px rgba(212, 106, 167, 0.12);
 }
 
 .kittyMusicImg {
@@ -64,7 +64,7 @@
   object-fit: cover;
   border-radius: 20px;
   border: 2px solid var(--red-pale);
-  box-shadow: 0 6px 18px rgba(255, 77, 121, 0.22);
+  box-shadow: 0 6px 18px rgba(212, 106, 167, 0.22);
 }
 
 .musicNotesWrap {
@@ -98,7 +98,7 @@
   align-items: center;
   gap: 15px;
   width: 100%;
-  box-shadow: 0 4px 18px rgba(255, 77, 121, 0.12);
+  box-shadow: 0 4px 18px rgba(212, 106, 167, 0.12);
   justify-content: space-between;
 }
 
@@ -116,7 +116,7 @@
   font-size: 1.1rem;
   flex-shrink: 0;
   transition: all 0.2s ease;
-  box-shadow: 0 3px 10px rgba(255, 77, 121, 0.15);
+  box-shadow: 0 3px 10px rgba(212, 106, 167, 0.15);
 }
 
 .playBtn:hover {

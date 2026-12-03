@@ -24,7 +24,7 @@
   border-radius: 28px;
   max-width: 440px;
   width: 100%;
-  box-shadow: 0 8px 30px rgba(255, 77, 121, 0.08);
+  box-shadow: 0 8px 30px rgba(212, 106, 167, 0.08);
   backdrop-filter: blur(10px);
 }
 
@@ -37,7 +37,7 @@
   height: 110px;
   object-fit: contain;
   mix-blend-mode: multiply;
-  filter: drop-shadow(0 4px 12px rgba(255, 77, 121, 0.2));
+  filter: drop-shadow(0 4px 12px rgba(212, 106, 167, 0.2));
 }
 
 .textGroup {

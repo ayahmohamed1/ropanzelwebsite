@@ -2,20 +2,20 @@ import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App.jsx'
 
-// Hello Kitty Pink & White design tokens
+// Mauve and white design tokens
 const globalStyles = `
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --red:        #ff4d79;          /* Hello Kitty vibrant pink */
-    --red-dark:   #d81b60;          /* deeper pink for titles */
-    --red-pale:   #ffb6c1;          /* soft pastel pink */
-    --pink-soft:  #ffe4ec;          /* baby pink cards / badges */
-    --paper:      #fff5f8;          /* Hello Kitty blush white background */
-    --bg:         #fff5f8;
+    --red:        #D46AA7;
+    --red-dark:   #A84780;
+    --red-pale:   #E8A6CB;
+    --pink-soft:  #F7E5F0;
+    --paper:      #FCF5F9;
+    --bg:         #FCF5F9;
     --card:       #ffffff;          /* crisp clean white surfaces */
     --text:       #3c1e28;          /* dark berry brown text */
-    --text-light: #8e556b;          /* muted mauve-pink text */
+    --text-light: #8e556b;
     --font-hand:  'Caveat', cursive;
     --font-body:  'Nunito', sans-serif;
   }
@@ -28,7 +28,7 @@ const globalStyles = `
     -webkit-font-smoothing: antialiased;
   }
 
-  /* Shared return button used across all pages - Hello Kitty Pink & White */
+  /* Shared return button used across all pages */
   .btn-return {
     font-family: var(--font-body);
     font-size: 0.75rem;
@@ -41,14 +41,14 @@ const globalStyles = `
     background: #ffffff;
     color: var(--red);
     cursor: pointer;
-    box-shadow: 0 3px 12px rgba(255, 77, 121, 0.16);
+    box-shadow: 0 3px 12px rgba(212, 106, 167, 0.16);
     transition: all 0.25s ease;
   }
   .btn-return:hover {
     background: var(--red);
     color: #ffffff;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(255, 77, 121, 0.32);
+    box-shadow: 0 6px 20px rgba(212, 106, 167, 0.32);
   }
 `
 
